@@ -1,0 +1,15 @@
+[
+  {
+    "text": "- Optimize a model on a smaller domain-specific dataset.\n- Recommended when a pretrulned model doesn't perform your task well or when you want to teach it something new.\n- Adapt to specific style and tone; and learn human preferences",
+    "metadata": {
+      "headings": [
+        "Fine-tuning a pretrained model"
+      ],
+      "page_numbers": [
+        1
+      ],
+      "source": "test_documents\\image2.png",
+      "document_id": "74b84b92-7718-483b-a24c-b0f8ff5e921d"
+    }
+  }
+]
